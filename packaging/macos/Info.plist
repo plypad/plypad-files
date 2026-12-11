@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Plypad Files</string>
+	<key>CFBundleName</key>
+	<string>Plypad Files</string>
+	<key>CFBundleExecutable</key>
+	<string>plypad-files</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.plypad.files</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>__VERSION__</string>
+	<key>CFBundleVersion</key>
+	<string>__VERSION__</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright (C) 2026 Plypad LLC</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Plypad Files needs access to share the folder you chose on your Desktop.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Plypad Files needs access to share the folder you chose in Documents.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Plypad Files needs access to share the folder you chose in Downloads.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Plypad Files needs access to share a folder you chose on a removable disk.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Plypad Files needs access to share a folder you chose on a network volume.</string>
+</dict>
+</plist>

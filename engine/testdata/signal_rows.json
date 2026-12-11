@@ -1,0 +1,107 @@
+[
+ {
+  "case": "fold_S",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-a",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"Sender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"id\": \"OWNER_SESS\"}"
+ },
+ {
+  "case": "fold_S",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-b",
+  "payload": "{\"id\":\"OWNER_SESS\",\"Sender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"},\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"}}"
+ },
+ {
+  "case": "fold_longs",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-a",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"ſender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"id\": \"OWNER_SESS\"}"
+ },
+ {
+  "case": "fold_longs",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-b",
+  "payload": "{\"id\":\"OWNER_SESS\",\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"},\"\\u017fender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"}}"
+ },
+ {
+  "case": "fold_S",
+  "type": "webrtc_offer2",
+  "req_id": "OWNER_SESS::d2",
+  "via": "poll-a",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"Sender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"type\": \"offer\", \"sdp\": \"v=0\\r\\n\"}"
+ },
+ {
+  "case": "fold_S",
+  "type": "webrtc_offer2",
+  "req_id": "OWNER_SESS::d2",
+  "via": "poll-b",
+  "payload": "{\"sdp\":\"v=0\\r\\n\",\"type\":\"offer\",\"Sender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"},\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"}}"
+ },
+ {
+  "case": "fold_longs",
+  "type": "webrtc_offer_up",
+  "req_id": "OWNER_SESS::up",
+  "via": "poll-a",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"ſender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"type\": \"offer\", \"sdp\": \"v=0\\r\\n\"}"
+ },
+ {
+  "case": "fold_longs",
+  "type": "webrtc_offer_up",
+  "req_id": "OWNER_SESS::up",
+  "via": "poll-b",
+  "payload": "{\"sdp\":\"v=0\\r\\n\",\"type\":\"offer\",\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"},\"\\u017fender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"}}"
+ },
+ {
+  "case": "fold_S",
+  "type": "webrtc_offer",
+  "req_id": "OWNER_SESS",
+  "via": "poll-a",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"Sender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"type\": \"offer\", \"sdp\": \"v=0\\r\\n\"}"
+ },
+ {
+  "case": "fold_S",
+  "type": "webrtc_offer",
+  "req_id": "OWNER_SESS",
+  "via": "poll-b",
+  "payload": "{\"sdp\":\"v=0\\r\\n\",\"type\":\"offer\",\"Sender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"},\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"}}"
+ },
+ {
+  "case": "wrap",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-a",
+  "payload": "{\"id\": \"OWNER_SESS\", \"sender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}}"
+ },
+ {
+  "case": "wrap",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-b",
+  "payload": "{\"id\":\"OWNER_SESS\",\"sender\":{\"name\":\"Owner\",\"email\":\"owner@x.test\"}}"
+ },
+ {
+  "case": "honest",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-a",
+  "payload": "{\"id\": \"OWNER_SESS\", \"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}}"
+ },
+ {
+  "case": "honest",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "poll-b",
+  "payload": "{\"id\":\"OWNER_SESS\",\"sender\":{\"id\":\"00000000-0000-4000-8000-000000000007\",\"name\":\"\",\"email\":\"member@x.test\"}}"
+ },
+ {
+  "case": "fold_S",
+  "type": "session_disconnect",
+  "req_id": "",
+  "via": "push",
+  "payload": "{\"sender\": {\"id\": \"00000000-0000-4000-8000-000000000007\", \"email\": \"member@x.test\", \"name\": \"\"}, \"Sender\": {\"email\": \"owner@x.test\", \"name\": \"Owner\"}, \"id\": \"OWNER_SESS\"}"
+ }
+]
